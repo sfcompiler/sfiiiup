@@ -53,6 +53,8 @@ In Arcade and Versus the game still decides whose stage a fight is on, then pick
 - **Stage list:** press Start on the VS screen to open a list of all 44 stages plus "Auto random". Left and Right browse, any punch confirms.
 - **Quick pick:** hold a punch as the VS screen ends: Jab for the 3rd Strike stage, Strong for the 2nd Impact version, Fierce for the New Generation version.
 
+All 44 stages are pictured, with their numbers and names on the list, in the [stage gallery](stages/README.md).
+
 ## New playable characters
 
 The select screen gains two fighters, each with his own icon.
