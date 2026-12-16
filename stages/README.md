@@ -1,7 +1,7 @@
 # Stages
 
-All 44 stages in 3rd Strike Upper, each with its number and name on the Versus stage select. Each picture shows
-the stage as a round starts, with the fighters and the on-screen display taken out.
+All 44 stages in 3rd Strike Upper, each with its number and name on the Versus stage select. Each picture is the
+whole stage, from the camera's left end to its right end, with the fighters and the on-screen display taken out.
 
 <p align="center">
   <img src="00-stage-select-menu.png" width="480" alt="VS screen with the stage select open on 39 1ST CHERRY BLOSSOMS">
@@ -14,111 +14,191 @@ In Versus, press Start on the VS screen to open the list. Left and Right browse,
 - `2ND`: 15 stages from 2nd Impact (22 to 36)
 - `1ST`: 8 stages from New Generation, the first Street Fighter III (37 to 44)
 
+In the game the camera only shows part of a stage at a time, and distant layers scroll more slowly than the
+ground the fighters stand on. These pictures follow the ground: it lines up exactly from end to end, and the
+distant layers are spread across the same width, so they look a little wider than they do in play. Everything is
+shown at the same moment, so animated scenery is shown as it is at one instant.
+
 ## 3rd Strike (01 to 21)
 
-<table>
-<tr>
-<td width="50%"><img src="01-3rd-gill.png" alt="Gill's stage"><br><code>01 3RD GILL</code><br>Gill's stage</td>
-<td width="50%"><img src="02-3rd-alex.png" alt="Alex's stage"><br><code>02 3RD ALEX</code><br>Alex's stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="03-3rd-ryu.png" alt="Ryu's stage"><br><code>03 3RD RYU</code><br>Ryu's stage</td>
-<td width="50%"><img src="04-3rd-yun.png" alt="Yun's stage"><br><code>04 3RD YUN</code><br>Yun's stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="05-3rd-dudley.png" alt="Dudley's stage"><br><code>05 3RD DUDLEY</code><br>Dudley's stage</td>
-<td width="50%"><img src="06-3rd-necro.png" alt="Necro's stage"><br><code>06 3RD NECRO</code><br>Necro's stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="07-3rd-hugo.png" alt="Hugo's stage"><br><code>07 3RD HUGO</code><br>Hugo's stage</td>
-<td width="50%"><img src="08-3rd-ibuki.png" alt="Ibuki's stage"><br><code>08 3RD IBUKI</code><br>Ibuki's stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="09-3rd-elena.png" alt="Elena's stage"><br><code>09 3RD ELENA</code><br>Elena's stage</td>
-<td width="50%"><img src="10-3rd-oro.png" alt="Oro's stage"><br><code>10 3RD ORO</code><br>Oro's stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="11-3rd-yang.png" alt="Yang's stage"><br><code>11 3RD YANG</code><br>Yang's stage</td>
-<td width="50%"><img src="12-3rd-ken.png" alt="Ken's stage"><br><code>12 3RD KEN</code><br>Ken's stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="13-3rd-sean.png" alt="Sean's stage"><br><code>13 3RD SEAN</code><br>Sean's stage</td>
-<td width="50%"><img src="14-3rd-urien.png" alt="Urien's stage"><br><code>14 3RD URIEN</code><br>Urien's stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="15-3rd-akuma.png" alt="Akuma's stage"><br><code>15 3RD AKUMA</code><br>Akuma's stage</td>
-<td width="50%"><img src="16-3rd-gouki.png" alt="Shin Akuma's (Gouki's) stage"><br><code>16 3RD GOUKI</code><br>Shin Akuma's (Gouki's) stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="17-3rd-chun-li.png" alt="Chun-Li's stage"><br><code>17 3RD CHUN LI</code><br>Chun-Li's stage</td>
-<td width="50%"><img src="18-3rd-makoto.png" alt="Makoto's stage"><br><code>18 3RD MAKOTO</code><br>Makoto's stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="19-3rd-q.png" alt="Q's stage, which in 3rd Strike is the same as Dudley's"><br><code>19 3RD Q</code><br>Q's stage, which in 3rd Strike is the same as Dudley's</td>
-<td width="50%"><img src="20-3rd-twelve.png" alt="Twelve's stage"><br><code>20 3RD TWELVE</code><br>Twelve's stage</td>
-</tr>
-<tr>
-<td width="50%"><img src="21-3rd-remy.png" alt="Remy's stage"><br><code>21 3RD REMY</code><br>Remy's stage</td>
-<td width="50%"></td>
-</tr>
-</table>
+<img src="01-3rd-gill.png" width="100%" alt="Gill's stage, whole stage">
+
+<code>01 3RD GILL</code> · Gill's stage
+
+<img src="02-3rd-alex.png" width="100%" alt="Alex's stage, whole stage">
+
+<code>02 3RD ALEX</code> · Alex's stage
+
+<img src="03-3rd-ryu.png" width="100%" alt="Ryu's stage, whole stage">
+
+<code>03 3RD RYU</code> · Ryu's stage
+
+<img src="04-3rd-yun.png" width="100%" alt="Yun's stage, whole stage">
+
+<code>04 3RD YUN</code> · Yun's stage
+
+<img src="05-3rd-dudley.png" width="100%" alt="Dudley's stage, whole stage">
+
+<code>05 3RD DUDLEY</code> · Dudley's stage
+
+<img src="06-3rd-necro.png" width="100%" alt="Necro's stage, whole stage">
+
+<code>06 3RD NECRO</code> · Necro's stage
+
+<img src="07-3rd-hugo.png" width="100%" alt="Hugo's stage, whole stage">
+
+<code>07 3RD HUGO</code> · Hugo's stage
+
+<img src="08-3rd-ibuki.png" width="100%" alt="Ibuki's stage, whole stage">
+
+<code>08 3RD IBUKI</code> · Ibuki's stage
+
+<img src="09-3rd-elena.png" width="100%" alt="Elena's stage, whole stage">
+
+<code>09 3RD ELENA</code> · Elena's stage
+
+<img src="10-3rd-oro.png" width="100%" alt="Oro's stage, whole stage">
+
+<code>10 3RD ORO</code> · Oro's stage
+
+<img src="11-3rd-yang.png" width="100%" alt="Yang's stage, whole stage">
+
+<code>11 3RD YANG</code> · Yang's stage
+
+<img src="12-3rd-ken.png" width="100%" alt="Ken's stage, whole stage">
+
+<code>12 3RD KEN</code> · Ken's stage
+
+<img src="13-3rd-sean.png" width="100%" alt="Sean's stage, whole stage">
+
+<code>13 3RD SEAN</code> · Sean's stage
+
+<img src="14-3rd-urien.png" width="100%" alt="Urien's stage, whole stage">
+
+<code>14 3RD URIEN</code> · Urien's stage
+
+<img src="15-3rd-akuma.png" width="100%" alt="Akuma's stage, whole stage">
+
+<code>15 3RD AKUMA</code> · Akuma's stage
+
+<img src="16-3rd-gouki.png" width="100%" alt="Shin Akuma's (Gouki's) stage, whole stage">
+
+<code>16 3RD GOUKI</code> · Shin Akuma's (Gouki's) stage
+
+<img src="17-3rd-chun-li.png" width="100%" alt="Chun-Li's stage, whole stage">
+
+<code>17 3RD CHUN LI</code> · Chun-Li's stage
+
+<img src="18-3rd-makoto.png" width="100%" alt="Makoto's stage, whole stage">
+
+<code>18 3RD MAKOTO</code> · Makoto's stage
+
+<img src="19-3rd-q.png" width="100%" alt="Q's stage, which in 3rd Strike is the same as Dudley's, whole stage">
+
+<code>19 3RD Q</code> · Q's stage, which in 3rd Strike is the same as Dudley's
+
+<img src="20-3rd-twelve.png" width="100%" alt="Twelve's stage, whole stage">
+
+<code>20 3RD TWELVE</code> · Twelve's stage
+
+<img src="21-3rd-remy.png" width="100%" alt="Remy's stage, whole stage">
+
+<code>21 3RD REMY</code> · Remy's stage
 
 ## 2nd Impact (22 to 36)
 
-<table>
-<tr>
-<td width="50%"><img src="22-2nd-gill-temple.png" alt="Gill temple (Gill)"><br><code>22 2ND GILL TEMPLE</code><br>Gill temple (Gill)</td>
-<td width="50%"><img src="23-2nd-new-york-stars.png" alt="New York, Stars & Stripes (Alex)"><br><code>23 2ND NEW YORK STARS</code><br>New York, Stars & Stripes (Alex)</td>
-</tr>
-<tr>
-<td width="50%"><img src="24-2nd-japan-waterfall.png" alt="Japan waterfall (Ryu)"><br><code>24 2ND JAPAN WATERFALL</code><br>Japan waterfall (Ryu)</td>
-<td width="50%"><img src="25-2nd-hong-kong-market.png" alt="Hong Kong market (Yun)"><br><code>25 2ND HONG KONG MARKET</code><br>Hong Kong market (Yun)</td>
-</tr>
-<tr>
-<td width="50%"><img src="26-2nd-london-street.png" alt="London street (Dudley)"><br><code>26 2ND LONDON STREET</code><br>London street (Dudley)</td>
-<td width="50%"><img src="27-2nd-russian-lab-red.png" alt="Russian lab, red (Necro)"><br><code>27 2ND RUSSIAN LAB RED</code><br>Russian lab, red (Necro)</td>
-</tr>
-<tr>
-<td width="50%"><img src="28-2nd-beer-festival.png" alt="German beer festival (Hugo)"><br><code>28 2ND BEER FESTIVAL</code><br>German beer festival (Hugo)</td>
-<td width="50%"><img src="29-2nd-kyoto-shrine.png" alt="Kyoto shrine house (Ibuki)"><br><code>29 2ND KYOTO SHRINE</code><br>Kyoto shrine house (Ibuki)</td>
-</tr>
-<tr>
-<td width="50%"><img src="30-2nd-african-coast.png" alt="African coast, night (Elena)"><br><code>30 2ND AFRICAN COAST</code><br>African coast, night (Elena)</td>
-<td width="50%"><img src="31-2nd-brazil-cave.png" alt="Brazilian jungle cave (Oro)"><br><code>31 2ND BRAZIL CAVE</code><br>Brazilian jungle cave (Oro)</td>
-</tr>
-<tr>
-<td width="50%"><img src="32-2nd-chinese-temple.png" alt="Chinese temple (Yang)"><br><code>32 2ND CHINESE TEMPLE</code><br>Chinese temple (Yang)</td>
-<td width="50%"><img src="33-2nd-san-francisco.png" alt="San Francisco harbour (Ken)"><br><code>33 2ND SAN FRANCISCO</code><br>San Francisco harbour (Ken)</td>
-</tr>
-<tr>
-<td width="50%"><img src="34-2nd-sao-paulo-street.png" alt="São Paulo street (Sean)"><br><code>34 2ND SAO PAULO STREET</code><br>São Paulo street (Sean)</td>
-<td width="50%"><img src="35-2nd-desert-ruins.png" alt="Desert ruins (Urien)"><br><code>35 2ND DESERT RUINS</code><br>Desert ruins (Urien)</td>
-</tr>
-<tr>
-<td width="50%"><img src="36-2nd-jungle-waterfall.png" alt="Jungle waterfall (Akuma)"><br><code>36 2ND JUNGLE WATERFALL</code><br>Jungle waterfall (Akuma)</td>
-<td width="50%"></td>
-</tr>
-</table>
+<img src="22-2nd-gill-temple.png" width="100%" alt="Gill temple (Gill), whole stage">
+
+<code>22 2ND GILL TEMPLE</code> · Gill temple (Gill)
+
+<img src="23-2nd-new-york-stars.png" width="100%" alt="New York, Stars & Stripes (Alex), whole stage">
+
+<code>23 2ND NEW YORK STARS</code> · New York, Stars & Stripes (Alex)
+
+<img src="24-2nd-japan-waterfall.png" width="100%" alt="Japan waterfall (Ryu), whole stage">
+
+<code>24 2ND JAPAN WATERFALL</code> · Japan waterfall (Ryu)
+
+<img src="25-2nd-hong-kong-market.png" width="100%" alt="Hong Kong market (Yun), whole stage">
+
+<code>25 2ND HONG KONG MARKET</code> · Hong Kong market (Yun)
+
+<img src="26-2nd-london-street.png" width="100%" alt="London street (Dudley), whole stage">
+
+<code>26 2ND LONDON STREET</code> · London street (Dudley)
+
+<img src="27-2nd-russian-lab-red.png" width="100%" alt="Russian lab, red (Necro), whole stage">
+
+<code>27 2ND RUSSIAN LAB RED</code> · Russian lab, red (Necro)
+
+<img src="28-2nd-beer-festival.png" width="100%" alt="German beer festival (Hugo), whole stage">
+
+<code>28 2ND BEER FESTIVAL</code> · German beer festival (Hugo)
+
+<img src="29-2nd-kyoto-shrine.png" width="100%" alt="Kyoto shrine house (Ibuki), whole stage">
+
+<code>29 2ND KYOTO SHRINE</code> · Kyoto shrine house (Ibuki)
+
+<img src="30-2nd-african-coast.png" width="100%" alt="African coast, night (Elena), whole stage">
+
+<code>30 2ND AFRICAN COAST</code> · African coast, night (Elena)
+
+<img src="31-2nd-brazil-cave.png" width="100%" alt="Brazilian jungle cave (Oro), whole stage">
+
+<code>31 2ND BRAZIL CAVE</code> · Brazilian jungle cave (Oro)
+
+<img src="32-2nd-chinese-temple.png" width="100%" alt="Chinese temple (Yang), whole stage">
+
+<code>32 2ND CHINESE TEMPLE</code> · Chinese temple (Yang)
+
+<img src="33-2nd-san-francisco.png" width="100%" alt="San Francisco harbour (Ken), whole stage">
+
+<code>33 2ND SAN FRANCISCO</code> · San Francisco harbour (Ken)
+
+<img src="34-2nd-sao-paulo-street.png" width="100%" alt="São Paulo street (Sean), whole stage">
+
+<code>34 2ND SAO PAULO STREET</code> · São Paulo street (Sean)
+
+<img src="35-2nd-desert-ruins.png" width="100%" alt="Desert ruins (Urien), whole stage">
+
+<code>35 2ND DESERT RUINS</code> · Desert ruins (Urien)
+
+<img src="36-2nd-jungle-waterfall.png" width="100%" alt="Jungle waterfall (Akuma), whole stage">
+
+<code>36 2ND JUNGLE WATERFALL</code> · Jungle waterfall (Akuma)
 
 ## New Generation (37 to 44)
 
-<table>
-<tr>
-<td width="50%"><img src="37-1st-volcano.png" alt="Volcano (Gill)"><br><code>37 1ST VOLCANO</code><br>Volcano (Gill)</td>
-<td width="50%"><img src="38-1st-new-york-graffiti.png" alt="New York graffiti alley (Alex)"><br><code>38 1ST NEW YORK GRAFFITI</code><br>New York graffiti alley (Alex)</td>
-</tr>
-<tr>
-<td width="50%"><img src="39-1st-cherry-blossoms.png" alt="Japan cherry blossoms (Ryu)"><br><code>39 1ST CHERRY BLOSSOMS</code><br>Japan cherry blossoms (Ryu)</td>
-<td width="50%"><img src="40-1st-london-rain.png" alt="London street, rain (Dudley)"><br><code>40 1ST LONDON RAIN</code><br>London street, rain (Dudley)</td>
-</tr>
-<tr>
-<td width="50%"><img src="41-1st-russian-lab-blue.png" alt="Russian lab, blue (Necro)"><br><code>41 1ST RUSSIAN LAB BLUE</code><br>Russian lab, blue (Necro)</td>
-<td width="50%"><img src="42-1st-african-savanna.png" alt="African savanna (Elena)"><br><code>42 1ST AFRICAN SAVANNA</code><br>African savanna (Elena)</td>
-</tr>
-<tr>
-<td width="50%"><img src="43-1st-amber-cave.png" alt="Amber cave (Oro)"><br><code>43 1ST AMBER CAVE</code><br>Amber cave (Oro)</td>
-<td width="50%"><img src="44-1st-new-york-snow.png" alt="New York snowy street (Ken)"><br><code>44 1ST NEW YORK SNOW</code><br>New York snowy street (Ken)</td>
-</tr>
-</table>
+<img src="37-1st-volcano.png" width="100%" alt="Volcano (Gill), whole stage">
+
+<code>37 1ST VOLCANO</code> · Volcano (Gill)
+
+<img src="38-1st-new-york-graffiti.png" width="100%" alt="New York graffiti alley (Alex), whole stage">
+
+<code>38 1ST NEW YORK GRAFFITI</code> · New York graffiti alley (Alex)
+
+<img src="39-1st-cherry-blossoms.png" width="100%" alt="Japan cherry blossoms (Ryu), whole stage">
+
+<code>39 1ST CHERRY BLOSSOMS</code> · Japan cherry blossoms (Ryu)
+
+<img src="40-1st-london-rain.png" width="100%" alt="London street, rain (Dudley), whole stage">
+
+<code>40 1ST LONDON RAIN</code> · London street, rain (Dudley)
+
+<img src="41-1st-russian-lab-blue.png" width="100%" alt="Russian lab, blue (Necro), whole stage">
+
+<code>41 1ST RUSSIAN LAB BLUE</code> · Russian lab, blue (Necro)
+
+<img src="42-1st-african-savanna.png" width="100%" alt="African savanna (Elena), whole stage">
+
+<code>42 1ST AFRICAN SAVANNA</code> · African savanna (Elena)
+
+<img src="43-1st-amber-cave.png" width="100%" alt="Amber cave (Oro), whole stage">
+
+<code>43 1ST AMBER CAVE</code> · Amber cave (Oro)
+
+<img src="44-1st-new-york-snow.png" width="100%" alt="New York snowy street (Ken), whole stage">
+
+<code>44 1ST NEW YORK SNOW</code> · New York snowy street (Ken)
 
 [Back to the README](../README.md)
